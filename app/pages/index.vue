@@ -3,7 +3,7 @@
     <Hero />
     <AboutUs />
     <Services />
-    <!-- Futuras seções serão adicionadas aqui -->
+    <Contact />
   </div>
 </template>
 
@@ -11,6 +11,7 @@
 import Hero from '~/components/Hero.vue'
 import AboutUs from '~/components/AboutUs.vue'
 import Services from '~/components/Services.vue'
+import Contact from '~/components/Contact.vue'
 
 // Página inicial da Barbearia Elite
 </script>
